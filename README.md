@@ -220,3 +220,11 @@ Commercial use, white-labelling or a support agreement: open an issue and say wh
 <div align="center">
 <sub>PolyForm Noncommercial 1.0.0 · built by Dr Sohil Momin · <a href="https://drsamonline.github.io/tessera-app/">open the console</a></sub>
 </div>
+
+---
+
+## Support
+
+**Sponsor:** [GitHub Sponsors](https://github.com/sponsors/drsamonline) · UPI `drsohilboi@ybl` · [books](https://www.amazon.com/stores/author/B08ZT331LY/allbooks)
+
+Nothing is gated behind it: no accounts, no tracking.
