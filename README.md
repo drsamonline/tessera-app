@@ -10,6 +10,12 @@
 
 # TESSERA console
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="tessera-app — UNDER DEVELOPMENT — not finished, not released. Single-file CRM console: provenance per field, hash-chained ledger, works offline and as an installable app." width="100%">
+</p>
+<!-- visual:end -->
+
 **One customer view across every system, with a record you can prove.**
 
 A working, offline, installable console for the [TESSERA reference core](https://github.com/drsamonline/tessera) —
